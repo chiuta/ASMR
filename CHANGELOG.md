@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+## Nepublicat — 2026-11-29
+
+- Siguranță auditivă: volumul implicit este acum 50 % (era 80 %); nicio redare nu pornește singură la încărcare (verificat prin test: niciun AudioContext creat la deschidere); cursorul de volum se poate folosi de la tastatură. Test nou `tests/volum-implicit.test.mjs`. Sumele de control din `app.json` și din pagină au fost recalculate cu `fff-kit build.mjs apply`. Cronometrul de oprire, linkul `#mix=` și comenzile de la tastatură existau deja și nu au fost modificate.
+
 ## 2.3.3 — 2026-11-19
 
 - În limba maghiară la 320 px: butonul „A mix hivatkozásának másolása” nu mai împinge pagina în derulare orizontală; rândul de presetări trece pe o linie nouă (constatat de bateria adversarială din 19 noiembrie 2026, verificat înainte/după)
