@@ -104,7 +104,7 @@ Aceste aplicații se suprapun ca scop (sunet calm pentru relaxare și somn), dar
 
 ## Licență
 
-MIT pentru codul și structura aplicației — vezi fișierul `LICENSE`. Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
+Apache-2.0 pentru codul și structura aplicației — vezi fișierul `LICENSE`. Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
 
 Aplicația însăși conține doar mențiunea: „Fișierul e al tău. 100% local — fără cont, fără telemetrie, fără server.”
 
@@ -114,6 +114,6 @@ Alexio — Alexandru-Ionuț Chiuță. Contact: alexio@trom.tf
 
 ## Rezumat
 
-ASMR fără frontiere este un mixer de sunete ASMR într-un singur fișier: peisaje sonore stratificate (ploaie, ocean, foc, vânt, greieri, zgomot alb/roz/brun), declanșatoare tactile, efecte vizuale interactive, bătăi binaurale (Delta/Theta/Alpha/Beta) și temporizator de somn, toate sintetizate în timp real cu Web Audio API. Nu face cereri de rețea; în localStorage se păstrează doar presetările salvate de utilizator. Interfața este în română. Licență: MIT.
+ASMR fără frontiere este un mixer de sunete ASMR într-un singur fișier: peisaje sonore stratificate (ploaie, ocean, foc, vânt, greieri, zgomot alb/roz/brun), declanșatoare tactile, efecte vizuale interactive, bătăi binaurale (Delta/Theta/Alpha/Beta) și temporizator de somn, toate sintetizate în timp real cu Web Audio API. Nu face cereri de rețea; în localStorage se păstrează doar presetările salvate de utilizator. Interfața este în română. Licență: Apache-2.0.
 
 Audit: 2026-10-10 — verificat cod (fără cereri de rețea), accesibilitate (axe) și funcționare; adăugat avertisment.

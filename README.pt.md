@@ -102,7 +102,7 @@ Estas aplicações sobrepõem-se no objetivo (som calmante para relaxar e dormir
 
 ## Licença
 
-MIT para o código e a estrutura da aplicação — ver o ficheiro `LICENSE`. As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
+Apache-2.0 para o código e a estrutura da aplicação — ver o ficheiro `LICENSE`. As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
 
 A aplicação em si contém apenas a menção: «O ficheiro é teu. 100% local — sem conta, sem telemetria, sem servidor.»
 
@@ -112,6 +112,6 @@ Alexio — Alexandru-Ionuț Chiuță. Contacto: alexio@trom.tf
 
 ## Resumo
 
-A ASMR fără frontiere é um misturador de sons ASMR de ficheiro único: paisagens sonoras por camadas (chuva, oceano, fogo, vento, grilos, ruído branco/rosa/castanho), estímulos táteis, efeitos visuais interativos, batimentos binaurais (Delta/Theta/Alpha/Beta) e um temporizador para adormecer, tudo sintetizado em direto com a Web Audio API. Não faz pedidos de rede; apenas as predefinições guardadas pelo utilizador ficam em localStorage. A interface está em romeno. Licença: MIT.
+A ASMR fără frontiere é um misturador de sons ASMR de ficheiro único: paisagens sonoras por camadas (chuva, oceano, fogo, vento, grilos, ruído branco/rosa/castanho), estímulos táteis, efeitos visuais interativos, batimentos binaurais (Delta/Theta/Alpha/Beta) e um temporizador para adormecer, tudo sintetizado em direto com a Web Audio API. Não faz pedidos de rede; apenas as predefinições guardadas pelo utilizador ficam em localStorage. A interface está em romeno. Licença: Apache-2.0.
 
 Auditoria: 2026-10-10 — código verificado (sem pedidos de rede), acessibilidade (axe) e funcionamento; adicionado um aviso.

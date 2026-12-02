@@ -102,7 +102,7 @@ Queste app si sovrappongono per scopo (suono calmo per relax e sonno) ma funzion
 
 ## Licenza
 
-MIT per il codice e la struttura dell'app — vedi il file `LICENSE`. Le eventuali librerie di terzi incluse nel file mantengono le proprie licenze.
+Apache-2.0 per il codice e la struttura dell'app — vedi il file `LICENSE`. Le eventuali librerie di terzi incluse nel file mantengono le proprie licenze.
 
 L'app stessa contiene solo la dicitura: «Il file è tuo. 100% locale — senza account, senza telemetria, senza server.»
 
@@ -112,6 +112,6 @@ Alexio — Alexandru-Ionuț Chiuță. Contatto: alexio@trom.tf
 
 ## Riepilogo
 
-ASMR fără frontiere è un mixer di suoni ASMR in un unico file: paesaggi sonori a strati (pioggia, oceano, fuoco, vento, grilli, rumore bianco/rosa/marrone), stimoli tattili, effetti visivi interattivi, battiti binaurali (Delta/Theta/Alpha/Beta) e un timer per addormentarsi, il tutto sintetizzato dal vivo con la Web Audio API. Non effettua richieste di rete; in localStorage vengono conservati solo i preset salvati dall'utente. L'interfaccia è in rumeno. Licenza: MIT.
+ASMR fără frontiere è un mixer di suoni ASMR in un unico file: paesaggi sonori a strati (pioggia, oceano, fuoco, vento, grilli, rumore bianco/rosa/marrone), stimoli tattili, effetti visivi interattivi, battiti binaurali (Delta/Theta/Alpha/Beta) e un timer per addormentarsi, il tutto sintetizzato dal vivo con la Web Audio API. Non effettua richieste di rete; in localStorage vengono conservati solo i preset salvati dall'utente. L'interfaccia è in rumeno. Licenza: Apache-2.0.
 
 Audit: 2026-10-10 — codice verificato (nessuna richiesta di rete), accessibilità (axe) e funzionamento; aggiunta l'avvertenza.

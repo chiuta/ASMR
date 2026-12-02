@@ -102,7 +102,7 @@ Ezek az alkalmazások céljukban átfedik egymást (nyugtató hang pihenéshez �
 
 ## Licenc
 
-MIT az alkalmazás kódjára és szerkezetére — lásd a `LICENSE` fájlt. A fájlban esetleg szereplő harmadik féltől származó könyvtárak megtartják saját licencüket.
+Apache-2.0 az alkalmazás kódjára és szerkezetére — lásd a `LICENSE` fájlt. A fájlban esetleg szereplő harmadik féltől származó könyvtárak megtartják saját licencüket.
 
 Maga az alkalmazás csak ezt a megjegyzést tartalmazza: „A fájl a tiéd. 100%-ban helyi — fiók, telemetria és szerver nélkül.”
 
@@ -112,6 +112,6 @@ Alexio — Alexandru-Ionuț Chiuță. Elérhetőség: alexio@trom.tf
 
 ## Összefoglaló
 
-Az ASMR fără frontiere egyfájlos ASMR-hangkeverő: rétegezett hangtájképek (eső, óceán, tűz, szél, tücskök, fehér/rózsaszín/barna zaj), érintéses kiváltók, interaktív vizuális effektek, binaurális ütemek (Delta/Theta/Alpha/Beta) és elalvási időzítő, mindez élőben szintetizálva a Web Audio API-val. Nem küld hálózati kéréseket; csak a felhasználó által mentett előbeállítások maradnak a localStorage-ban. A felület román nyelvű. Licenc: MIT.
+Az ASMR fără frontiere egyfájlos ASMR-hangkeverő: rétegezett hangtájképek (eső, óceán, tűz, szél, tücskök, fehér/rózsaszín/barna zaj), érintéses kiváltók, interaktív vizuális effektek, binaurális ütemek (Delta/Theta/Alpha/Beta) és elalvási időzítő, mindez élőben szintetizálva a Web Audio API-val. Nem küld hálózati kéréseket; csak a felhasználó által mentett előbeállítások maradnak a localStorage-ban. A felület román nyelvű. Licenc: Apache-2.0.
 
 Audit: 2026-10-10 — a kód ellenőrizve (nincsenek hálózati kérések), a hozzáférhetőség (axe) és a működés; figyelmeztetés hozzáadva.
