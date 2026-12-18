@@ -20,8 +20,8 @@
     "asmr_ff_last",
     "asmr_ff_presets"
   ],
-  "sizeBytes": 859020,
-  "sha256": "cbf19a2ad8444a98dd1a3e515cd1df849437ee8b136b02addef8b860277d823b",
+  "sizeBytes": 860621,
+  "sha256": "6d0b65ed1b6493eac423dccae4cd0eebb0b845b47729ae787a50ffa60caa053a",
   "csp": {
     "present": true,
     "directives": {
