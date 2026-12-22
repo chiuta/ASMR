@@ -20,13 +20,13 @@
     "asmr_ff_last",
     "asmr_ff_presets"
   ],
-  "sizeBytes": 861956,
-  "sha256": "0cb95943725d803aebc97a8533f9b7d175c69badd0497f398fcaf8a77b6157e5",
+  "sizeBytes": 864394,
+  "sha256": "1faac2605b3e5750840728eb188b4a058100055da23ea6d9338489ad3a743420",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×9",
+      "script-src": "sha256×10",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "font-src": "data:",
