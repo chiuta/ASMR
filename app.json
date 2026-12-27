@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "asmr",
   "name": "ASMR fără frontiere",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "updated": "2026-12-27",
   "description": "ASMR fără frontiere — peisaje sonore, declanșatoare tactile și bătăi binaurale, sintetizate local în browser.",
   "egress": [],
@@ -20,8 +20,8 @@
     "asmr_ff_last",
     "asmr_ff_presets"
   ],
-  "sizeBytes": 870827,
-  "sha256": "e8b674eea5a47a84620782c116565e53957c538facf497a31fa76435548d0e3d",
+  "sizeBytes": 876032,
+  "sha256": "2a037d49e037d36aef8774ea5f04517c3c86f2c4996da677496ac3fb26347bf6",
   "csp": {
     "present": true,
     "directives": {
@@ -79,7 +79,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.4",
+    "version": "1.8.5",
     "modules": [
       "core",
       "store",
