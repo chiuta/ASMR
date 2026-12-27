@@ -8275,7 +8275,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta name="application-version" content="2.4.1">
 <meta name="last-updated" content="2026-12-27">
 <meta name="color-scheme" content="dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YhnnBNmbxkLcu2xG7hGViW2U8IJmiqBnrSu1hUAj3Lw=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-2Y5yVCMG/aioOyRrwDCZClgJPkTw/2pEzhfTriTJXa8=' 'sha256-TY6WJgzo4tvWetiEq/lmEDqeSUpwubXbMTAcrCf8PCg=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-dbpll1VpIlVuwygE6hhysPNdwCvPmnvTt27pK55HgBo=' 'sha256-2I7vYybhOrn8RMtSXeoAZSau+MqynnxUFg8vKk1gU78=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; media-src blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YhnnBNmbxkLcu2xG7hGViW2U8IJmiqBnrSu1hUAj3Lw=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-2Y5yVCMG/aioOyRrwDCZClgJPkTw/2pEzhfTriTJXa8=' 'sha256-TY6WJgzo4tvWetiEq/lmEDqeSUpwubXbMTAcrCf8PCg=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-5N6EZSgatPavFyqxsH6hat6PRx0+ZgIcEroOl6G7AvM=' 'sha256-2I7vYybhOrn8RMtSXeoAZSau+MqynnxUFg8vKk1gU78=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; media-src blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
 <meta name="theme-color" content="#171019">
 <meta name="description" content="ASMR fără frontiere — peisaje sonore, declanșatoare tactile și bătăi binaurale, sintetizate local în browser.">
 <title>ASMR fără frontiere</title>
@@ -10131,6 +10131,7 @@ input[type=text]{min-height:24px}
     Object.keys(LAYER_BY_ID).forEach(function (id) {
       setLayerSliderAndVolume(id, 0);
     });
+    if (window.ASMR_OWN) ASMR_OWN.mute();
     if (audioState.sleepFade && audioState.ctx) {
       const ctx = audioState.ctx;
       setTimeout(function () {
